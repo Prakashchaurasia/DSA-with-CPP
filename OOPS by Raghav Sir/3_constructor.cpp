@@ -1,0 +1,32 @@
+#include<iostream>
+#include<string>
+using namespace std;
+class Student{
+public:
+  string name;
+  int rollno;
+  float gpa;
+
+  Student(string s,int r,float g){  //constructor(parameterised)
+      name=s;
+      rollno=r;
+      gpa=g;
+  }
+};
+void print(Student s){
+    cout<<s.name<<" "<<s.rollno<<" "<<s.gpa<<endl;
+}
+int main(){
+  Student s1("Prakash",42,7.8);
+//   s1.name="Prakash";   
+//   s1.rollno=42;
+//   s1.gpa=7.8;
+
+  Student s2("Raghav Garg",76,8.2);
+//   s2.name="Raghav";   
+//   s2.rollno=76;
+//   s2.gpa=8.2;
+
+ print(s1);
+ print(s2);
+}
