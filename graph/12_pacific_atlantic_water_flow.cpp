@@ -21,7 +21,7 @@ public:
                 if(newRow<0 || newRow>=rows || newCol<0 || newCol>=cols || visited[newRow][newCol] || h[newRow][newCol]<h[i][j]) continue;
                 qu.push({newRow,newCol});
             }
-        }
+        }   
         return visited;
     }
     vector<vector<int>> pacificAtlantic(vector<vector<int>>& heights) {
