@@ -4,15 +4,17 @@ using namespace std;
 int find(vector<int> &parent,int x){
     // time complexity==O(log*n)
     // this helps to find from which group/cluster x belongs to
-    if(parent[x]==x) return;
+    if(parent[x]==x) return parent[x]=x;
     return parent[x]=find(parent,parent[x]);
 }
 
 void Union(vector<int> &parent,vector<int> &rank,int a,int b){
     // time complexity==O(log*n)
-    
+
     a=find(parent,a);
     b=find(parent,b);
+
+    if(a==b) return; // both present in same set
 
     if(rank[a]>=rank[b]){
         rank[a]++;
