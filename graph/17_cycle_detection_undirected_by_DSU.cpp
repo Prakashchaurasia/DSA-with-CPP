@@ -41,14 +41,6 @@ int main(){
         bool b=Union(parent,rank,x,y);
         if(b==true) cout<<"Cycle detection";
         else cout<<"cycle not detected";
-        // }
-        // else{
-        //     int x,y;
-        //     cin>>x>>y;
-        //     int p=find(parent,x);
-        //     int q=find(parent,y);
-        //     if(p==q) cout<<"Yes"<<endl;
-        //     else cout<<"No"<<endl;
-        // }
+        
     }
 }
