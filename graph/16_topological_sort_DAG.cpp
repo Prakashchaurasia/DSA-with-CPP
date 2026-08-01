@@ -2,6 +2,7 @@
 using namespace std;
 
 //it is also known as kahn's algorithm
+//cycle detection of directed graph
 
 vector<list<int>> graph;
 int v;
